@@ -4,6 +4,7 @@
   "description": "财贸生活 — 广东财贸职业技术学院校园生活助手（Expo / React Native / Expo Router）",
   "main": "expo-router/entry",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "start": "expo start",
     "android": "expo run:android",

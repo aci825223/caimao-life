@@ -43,6 +43,7 @@ yarn-error.*
 .env.*
 *.keystore
 *.pfx
+*.dpapi
 *.cer
 *.apk
 *.aab
